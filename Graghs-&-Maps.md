@@ -2,17 +2,17 @@
 
 <br>
 
-- [`SBBECommentaryArticle.R`](https://github.com/sbbe-oficial/SBBECommentaryArticle/blob/main/SBBECommentaryArticle/SBBECommentaryArticle.R)
+- [`SBBEDataAnalysis.R`](https://github.com/sbbe-oficial/SBBEDataAnalysis/blob/main/SBBEDataAnalysis/SBBEDataAnalysis.R)
 
 &nbsp;
 &nbsp;
 
-|Figure 1 (base map)|
+|SBBE Members — Stats|
 |---|
-|![SBBE Article Map (Figure 1)](https://github.com/sbbe-oficial/SBBECommentaryArticle/blob/main/SBBECommentaryArticle/SBBEPlots/SBBECommentaryArticle_Fig1-EN.png)|
+|![SBBE Members Stats](https://github.com/sbbe-oficial/SBBEDataAnalysis/blob/main/SBBEDataAnalysis/SBBEPlots/SBBEMembersStats.png)|
 
 &nbsp;
 
-|Figure 2|
-|------------------|
-| [![SBBE Article Map (Figure 2)](https://raw.githubusercontent.com/sbbe-oficial/SBBECommentaryArticle/main/SBBECommentaryArticle/SBBEPlots/SBBECommentaryArticle_Fig2-EN.jpg)](https://raw.githubusercontent.com/sbbe-oficial/SBBECommentaryArticle/main/SBBECommentaryArticle/SBBEPlots/SBBECommentaryArticle_Fig2-EN.pdf)|
+|SBBE Members — Represented Institutions|
+|---|
+|![SBBE Members — Represented Institutions](https://github.com/sbbe-oficial/SBBEDataAnalysis/blob/main/SBBEDataAnalysis/SBBEPlots/SBBEMembersInstitutions.png)|
