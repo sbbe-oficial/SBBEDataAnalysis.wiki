@@ -1,4 +1,4 @@
-> Both **Figure 1** and **Figure 2** were produced using the R script below, which incorporates data concerning [SBBE](https://www.sbbevol.org/en) membership, as well as [SBBE24](https://www.sbbevol.org/en/congressos) and [SBBE26](https://www.sbbevol.org/en/congressos) attendance.
+> Data analysis and graph plotting were conducted using the R script below:
 
 <br>
 
