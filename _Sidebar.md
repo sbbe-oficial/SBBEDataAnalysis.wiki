@@ -1,1 +1,1 @@
-* [**Graphs & Maps**](https://github.com/sbbe-oficial/SBBECommentaryArticle/wiki/Graphs&Maps)
+* [**Graphs & Maps**](https://github.com/sbbe-oficial/SBBECommentaryArticle/wiki/Graphs-&-Maps)
